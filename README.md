@@ -129,7 +129,7 @@ BeautifulSoup parses the HTML and extracts specific elements using CSS selectors
 
 ### 3. Data Processing
 ```python
-def analyze_quotes(quotes):
+def analyse_quotes(quotes):
     df = pd.DataFrame(quotes)
     author_counts = df['author'].value_counts()
     # Generate statistics
@@ -197,7 +197,7 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ## 👤 Author
 
-**Your Name**
+**Michael Khan**
 - GitHub: [@mikekhan100](https://github.com/mikekhan100)
 - LinkedIn: [Michael Khan](https://linkedin.com/in/mikekhan100)
 
